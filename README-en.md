@@ -18,7 +18,7 @@ This project implements an e-commerce backend as a set of cooperating microservi
 
 ## System Architecture
 
-![System Architecture](docs/domain/diagrams/system-architecture.png)
+![Traefik routes HTTPS requests to the Product, Order, Payment and Customer services in Kubernetes. Each service has its own database. Kafka carries events, and Grafana displays metrics, logs and traces.](docs/domain/diagrams/system-architecture-overview.png)
 
 ## Core Architecture
 
