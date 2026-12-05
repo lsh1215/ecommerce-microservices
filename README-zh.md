@@ -18,7 +18,7 @@
 
 ## 系统架构
 
-![Traefik 将 HTTPS 请求转发给 Kubernetes 中的商品、订单、支付和客户服务。每个服务都有独立的数据库。Kafka 传递事件，Grafana 展示指标、日志和链路追踪数据。](docs/domain/diagrams/system-architecture-overview.png)
+![Traefik 将 HTTPS 请求转发给 Kubernetes 中的商品、订单、支付和客户服务。每个服务都有独立的数据库。Kafka 传递事件，Grafana 展示指标、日志和链路追踪数据。](docs/system-architecture/system-architecture.png)
 
 ## 核心架构
 

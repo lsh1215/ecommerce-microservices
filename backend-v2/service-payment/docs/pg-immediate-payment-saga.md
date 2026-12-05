@@ -57,5 +57,5 @@ cd /Users/leesanghun/My_Project/ecommerce-microservices-worktrees/pg-immediate-p
 
 ## 관련 산출물
 
-- 시스템 아키텍처: `docs/architecture/pg-immediate-payment-system.excalidraw`
-- 이벤트 스토밍: `docs/architecture/pg-immediate-payment-event-storming.html`
+- 시스템 아키텍처: [pg-immediate-payment-system.excalidraw](pg-immediate-payment-system.excalidraw)
+- 이벤트 스토밍: [pg-immediate-payment-event-storming.html](pg-immediate-payment-event-storming.html)

@@ -18,7 +18,7 @@
 
 ## 시스템 아키텍처
 
-![Kubernetes에서 Traefik을 통해 접근하는 상품·주문·결제·고객 서비스와 각 데이터베이스, Kafka 이벤트 흐름, Grafana에서 확인하는 메트릭·로그·트레이스](docs/domain/diagrams/system-architecture-overview.png)
+![Kubernetes에서 Traefik을 통해 접근하는 상품·주문·결제·고객 서비스와 각 데이터베이스, Kafka 이벤트 흐름, Grafana에서 확인하는 메트릭·로그·트레이스](docs/system-architecture/system-architecture.png)
 
 ## 핵심 아키텍처
 
