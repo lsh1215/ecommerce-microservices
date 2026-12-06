@@ -100,7 +100,7 @@ docs/portfolio-screenshots/
 docs/evidence/
 docs/observability/
 docs/domain/event-storming-pg-payment-saga.md
-docs/domain/event-storming-pg-payment-saga.html
+/docs/**/*.html
 
 # === Local AI / Agent Artifacts ===
 .claude/
